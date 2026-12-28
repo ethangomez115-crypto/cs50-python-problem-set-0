@@ -25,3 +25,19 @@ The five programs were checked locally against the published CS50 Problem Set 0 
 - [Making Faces](https://cs50.harvard.edu/python/2022/psets/0/faces/)
 - [Einstein](https://cs50.harvard.edu/python/2022/psets/0/einstein/)
 - [Tip Calculator](https://cs50.harvard.edu/python/2022/psets/0/tip/)
+
+
+## CS50 Python problem sets
+
+Additional exercise starter files are organized by problem set:
+
+- [Set 1 — Conditionals](set1/README.md)
+- [Set 2 — Loops](set2/)
+- [Set 3 — Exceptions](set3/)
+- [Set 4 — Libraries](set4/)
+- [Set 5 — Unit Tests](set5/)
+- [Set 6 — File I/O](set6/)
+- [Set 7 — Regular Expressions](set7/)
+- [Set 8 — Object-Oriented Programming](set8/)
+
+**Progress note:** Sets 1–8 contain learning scaffolds and TODO comments, not completed solutions. They have not all been run through Check50. Complete, understand, and test each exercise before marking it finished or submitting it.
