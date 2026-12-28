@@ -8,7 +8,7 @@ This is an AI-assisted learning portfolio for independent Python practice. It is
 
 - `indoor.py` — converts input to lowercase while preserving punctuation and whitespace
 - `playback.py` — replaces spaces with three periods
-- `faces.py` — converts `:​)` and `:​(` emoticons to emoji
+- `faces.py` — converts `:)` and `:(` emoticons to emoji
 - `einstein.py` — calculates energy using E = mc²
 - `tip.py` — converts formatted dollar and percentage strings and calculates a tip
 
