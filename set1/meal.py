@@ -1,18 +1,17 @@
-# Meal Time — CS50 Python Problem Set 1
-# TODO:
-# 1. Ask for a time in 24-hour format.
-# 2. Convert the time to a decimal hour using the required helper.
-# 3. Print the correct meal label only for the specified time ranges.
-
 def main():
-    # Write your input and meal-selection logic here.
-    pass
+    time = convert(input("What time is it? "))
+
+    if 7 <= time <= 8:
+        print("breakfast time")
+    elif 12 <= time <= 13:
+        print("lunch time")
+    elif 18 <= time <= 19:
+        print("dinner time")
 
 
 def convert(time):
-    # Convert "HH:MM" to a decimal number of hours.
-    # Example: "7:30" should become 7.5.
-    pass
+    hours, minutes = time.split(":")
+    return int(hours) + int(minutes) / 60
 
 
 if __name__ == "__main__":
