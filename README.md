@@ -2,24 +2,26 @@
 
 ## Learning Portfolio
 
-This is a **learning portfolio** created for independent Python practice. It is **not an official Harvard/CS50 submission**.
+This is an AI-assisted learning portfolio for independent Python practice. It is not an official Harvard/CS50 submission.
 
-### Important Notes
+## Contents
 
-- **Verify each exercise against the current CS50 specification** before considering it complete.
-- **Run your own tests** to validate that each program works correctly.
-- This repository is for personal learning and practice only.
-- Do not submit any work from this repository to Harvard or CS50.
-- Do not enroll in any courses through this repository.
+- `indoor.py` — converts input to lowercase while preserving punctuation and whitespace
+- `playback.py` — replaces spaces with three periods
+- `faces.py` — converts `:​)` and `:​(` emoticons to emoji
+- `einstein.py` — calculates energy using E = mc²
+- `tip.py` — converts formatted dollar and percentage strings and calculates a tip
 
-### Contents
+## Verification
 
-- `indoor.py` - Input and lowercase conversion
-- `playback.py` - Replace spaces with ellipsis
-- `faces.py` - Emoji face converter
-- `einstein.py` - Mass-energy calculation
-- `tip.py` - Tip calculator
+The five programs were checked locally against the published CS50 Problem Set 0 examples, including additional whitespace-preservation coverage for Indoor Voice. All 15 manual test cases passed.
 
-### Disclaimer
+**Important:** These are local manual tests, not an official `check50` run. The CS50 `check50` tool requires the course's supported environment; no passing `check50` result is claimed here. Nothing has been submitted to CS50.
 
-AI-assisted Python practice portfolio for learning and independent testing; not an official Harvard submission.
+## Official specifications
+
+- [Indoor Voice](https://cs50.harvard.edu/python/2022/psets/0/indoor/)
+- [Playback Speed](https://cs50.harvard.edu/python/2022/psets/0/playback/)
+- [Making Faces](https://cs50.harvard.edu/python/2022/psets/0/faces/)
+- [Einstein](https://cs50.harvard.edu/python/2022/psets/0/einstein/)
+- [Tip Calculator](https://cs50.harvard.edu/python/2022/psets/0/tip/)
