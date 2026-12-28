@@ -1,18 +1,28 @@
 # CS50 Python — Problem Set 1
 
-**Status: In progress.** This folder tracks the Conditionals exercises as part of the learning portfolio. It is not an official CS50 submission.
+**Status: Solutions implemented; official Check50 and Submit50 still pending.**
 
 ## Exercises
 
-- [ ] Deep Thought (`deep.py`)
-- [ ] Home Federal Savings Bank (`bank.py`)
-- [ ] File Extensions (`extensions.py`)
-- [ ] Math Interpreter (`interpreter.py`)
-- [ ] Meal Time (`meal.py`)
+- [x] Deep Thought (`deep.py`)
+- [x] Home Federal Savings Bank (`bank.py`)
+- [x] File Extensions (`extensions.py`)
+- [x] Math Interpreter (`interpreter.py`)
+- [x] Meal Time (`meal.py`)
 
 ## Verification
 
-Check50 results have not yet been verified for this set. Record each result here only after running the corresponding official check in CS50's supported environment.
+The five programs were checked with representative local input/output tests. These are not official CS50 Check50 results. Run the official checks from this directory:
+
+```bash
+check50 cs50/problems/2022/python/deep
+check50 cs50/problems/2022/python/bank
+check50 cs50/problems/2022/python/extensions
+check50 cs50/problems/2022/python/interpreter
+check50 cs50/problems/2022/python/meal
+```
+
+Submit each assignment with `submit50` only after its Check50 run passes. No official CS50 submission has been made yet.
 
 ## Official instructions
 
