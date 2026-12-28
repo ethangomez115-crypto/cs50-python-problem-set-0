@@ -41,3 +41,8 @@ Additional exercise starter files are organized by problem set:
 - [Set 8 — Object-Oriented Programming](set8/)
 
 **Progress note:** Sets 1–8 contain learning scaffolds and TODO comments, not completed solutions. They have not all been run through Check50. Complete, understand, and test each exercise before marking it finished or submitting it.
+
+## Additional learning folders
+
+- [Set 9 — Et Cetera](set9/README.md): Week 9 concepts and original practice.
+- [Set 10 — Final Project](set10/README.md): workspace for the CS50P final project.
