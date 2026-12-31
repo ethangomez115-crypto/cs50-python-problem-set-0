@@ -18,6 +18,8 @@ This repository contains the user's CS50P practice work, problem-set solutions, 
 | Set 9 — Et Cetera | Original practice programs are included; no official Check50 problem-set slug |
 | Set 10 — Final Project | Personal Study Log implementation and unit tests are included; required video and official submission remain pending |
 
+See check50-results.txt for the detailed local verification report and remaining limitations.
+
 ## Running tests
 
 Install dependencies:

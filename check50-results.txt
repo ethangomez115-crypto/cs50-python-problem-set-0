@@ -1,0 +1,97 @@
+CS50P LOCAL VERIFICATION REPORT
+Date: 2026-12-31
+Environment: Python 3.13.18, Check50 3.5.1
+Repository: ethangomez115-crypto/cs50-python-problem-set-0
+Branch: main
+
+IMPORTANT
+- All Check50 commands were run with the -l flag (local mode).
+- These are local test results, not official CS50 submissions.
+- Submit50 has NOT been run.
+- Check50's mutation-test fixtures for some test assignments are unavailable for Python 3.13 in this environment. The installed fixtures include cpython-314 and cpython-315 files, but not cpython-313.
+
+SET 0 — FUNCTIONS
+PASS: indoor
+PASS: playback
+PASS: faces
+PASS: einstein
+PASS: tip
+Result: 5/5 passed.
+
+SET 1 — CONDITIONALS
+PASS: deep
+PASS: bank
+PASS: extensions
+PASS: interpreter
+PASS: meal
+Result: 5/5 passed.
+
+SET 2 — LOOPS
+PASS: camel
+PASS: coke
+PASS: nutrition
+PASS: plates
+PASS: twttr
+Result: 5/5 passed.
+
+SET 3 — EXCEPTIONS
+PASS: fuel
+PASS: grocery
+PASS: outdated
+PASS: taqueria
+Result: 4/4 passed.
+
+SET 4 — LIBRARIES
+PASS: adieu
+PASS: bitcoin
+PASS: emojize
+PASS: figlet
+PASS: game
+PASS: professor
+Result: 6/6 passed.
+
+SET 5 — UNIT TESTS
+PASS: repository pytest suites for test_bank.py, test_fuel.py, test_plates.py, and test_twttr.py.
+NOTE: Check50 recognized the test files and ran the correct-implementation checks, but could not complete mutation checks because the Python 3.13 compiled fixture files were missing.
+Result: local pytest tests pass; full Check50 mutation stage environment-blocked.
+
+SET 6 — FILE I/O
+PASS: lines
+PASS: pizza
+PASS: scourgify
+PASS: shirt
+Result: 4/4 passed.
+
+SET 7 — REGULAR EXPRESSIONS
+PASS: numb3rs core solution checks
+PASS: working core solution checks
+PASS: um core solution checks
+PASS: local pytest tests for test_numb3rs.py, test_working.py, and test_um.py
+NOTE: Check50 could not complete mutation checks because the Python 3.13 compiled fixture files were missing.
+NOTE: regular.py is an extra practice program, not an official 2022 Check50 slug.
+
+SET 8 — OBJECT-ORIENTED PROGRAMMING
+PASS: jar
+PASS: seasons
+PASS: shirtificate
+Result: 3/3 passed.
+
+SET 9 — ET CETERA
+PASS: argparse_demo.py executed.
+PASS: functions_and_unpacking.py executed.
+PASS: generators.py executed.
+PASS: sets_and_comprehensions.py executed.
+NOTE: These are original practice examples; there is no official Check50 problem-set slug for this folder.
+
+SET 10 — FINAL PROJECT
+PASS: Check50 project README/code structure checks.
+PASS: Personal Study Log unit tests.
+NOTE: The Check50 README check only verifies that the README is long enough and contains a URL; it does not verify that the URL is a project video.
+NOTE: The required project video has NOT yet been recorded or linked.
+
+REPOSITORY PYTEST
+PASS: python3 -m pytest -q
+Result: 108 passed.
+
+SUBMISSION STATUS
+No Submit50 submissions have been made or verified. GitHub commits and local Check50 runs do not count as official CS50 submissions.
