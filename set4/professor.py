@@ -1,9 +1,48 @@
-# Little Professor — CS50 Python Problem Set 4
-# TODO: Generate questions, allow the required attempts, and report the score.
+import random
+
 
 def main():
-    # Validate level and run the specified number of questions.
-    pass
+    level = get_level()
+    score = 0
+
+    for _ in range(10):
+        x = generate_integer(level)
+        y = generate_integer(level)
+        answer = x + y
+        for _ in range(3):
+            try:
+                guess = int(input(f"{x} + {y} = "))
+            except ValueError:
+                guess = None
+            if guess == answer:
+                score += 1
+                break
+            print("EEE")
+        else:
+            print(f"{x} + {y} = {answer}")
+
+    print(f"Score: {score}")
+
+
+def get_level():
+    while True:
+        try:
+            level = int(input("Level: "))
+            if level in (1, 2, 3):
+                return level
+        except ValueError:
+            pass
+
+
+def generate_integer(level):
+    if level == 1:
+        return random.randint(0, 9)
+    if level in (2, 3):
+        low = 10 ** (level - 1)
+        high = (10 ** level) - 1
+        return random.randint(low, high)
+    raise ValueError("Level must be 1, 2, or 3")
+
 
 if __name__ == "__main__":
     main()

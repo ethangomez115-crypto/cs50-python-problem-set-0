@@ -1,9 +1,18 @@
-# Nutrition Facts — CS50 Python Problem Set 2
-# TODO: Look up a fruit in the provided nutrition dictionary and print its calories.
+FRUITS = {
+    "apple": 130, "avocado": 50, "banana": 110, "cantaloupe": 50,
+    "grapefruit": 60, "grapes": 90, "honeydew melon": 50, "kiwi": 90, "kiwifruit": 90,
+    "lemon": 15, "lime": 20, "nectarine": 60, "orange": 80,
+    "peach": 60, "pear": 100, "pineapple": 50, "plums": 70,
+    "strawberries": 50, "sweet cherries": 100, "tangerine": 50,
+    "watermelon": 80,
+}
+
 
 def main():
-    # Read the fruit name and handle the listed fruits.
-    pass
+    fruit = input("Item: ").strip().lower()
+    if fruit in FRUITS:
+        print(f"Calories: {FRUITS[fruit]}")
+
 
 if __name__ == "__main__":
     main()

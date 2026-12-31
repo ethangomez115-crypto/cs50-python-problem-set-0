@@ -1,4 +1,14 @@
-# Testing twttr — CS50 Python Problem Set 5
-# TODO: Import twttr and write pytest tests for shorten, including edge cases.
+import pytest
+from twttr import shorten
 
-# Add test functions here.
+
+@pytest.mark.parametrize(
+    ("word", "expected"),
+    [
+        ("Twitter", "Twttr"), ("What's your name?", "Wht's yr nm?"),
+        ("CS50", "CS50"), ("AEIOUaeiou", ""), ("rhythm", "rhythm"),
+        ("Hello, World!", "Hll, Wrld!"),
+    ],
+)
+def test_shorten(word, expected):
+    assert shorten(word) == expected

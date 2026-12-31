@@ -1,7 +1,13 @@
-# um — CS50 Python Problem Set 7
-# TODO: Count standalone occurrences of 'um' in a text using re.
+import re
+
+
 def count(s):
-    pass
+    return len(re.findall(r"\bum\b", s, flags=re.IGNORECASE))
+
+
 def main():
-    pass
-if __name__ == "__main__": main()
+    print(count(input("Text: ")))
+
+
+if __name__ == "__main__":
+    main()

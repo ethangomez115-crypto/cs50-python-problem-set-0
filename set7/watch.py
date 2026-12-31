@@ -1,5 +1,20 @@
-# Watch on YouTube — CS50 Python Problem Set 7
-# TODO: Extract a YouTube video ID from supported URLs and print the embed URL.
+import re
+
+
 def main():
-    pass
-if __name__ == "__main__": main()
+    print(parse(input("HTML: ")))
+
+
+def parse(s):
+    match = re.search(
+        r'<iframe[^>]+src=["\']https?://(?:www\.)?youtube\.com/embed/([A-Za-z0-9_-]+)',
+        s,
+        flags=re.IGNORECASE,
+    )
+    if match:
+        return f"https://youtu.be/{match.group(1)}"
+    return None
+
+
+if __name__ == "__main__":
+    main()

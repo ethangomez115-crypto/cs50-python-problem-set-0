@@ -1,9 +1,16 @@
-# Grocery List — CS50 Python Problem Set 3
-# TODO: Count entered items and print them alphabetically with counts.
-
 def main():
-    # Read items until EOF; normalize case and count occurrences.
-    pass
+    items = {}
+    while True:
+        try:
+            item = input().strip().upper()
+        except EOFError:
+            break
+        if item:
+            items[item] = items.get(item, 0) + 1
+
+    for item in sorted(items):
+        print(items[item], item)
+
 
 if __name__ == "__main__":
     main()

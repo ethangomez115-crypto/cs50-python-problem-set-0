@@ -1,9 +1,22 @@
-# Frank, Ian and Glen's Letters — CS50 Python Problem Set 4
-# TODO: Use pyfiglet to render text in a selected or random font.
+import random
+import sys
+from pyfiglet import Figlet
+
 
 def main():
-    # Validate command-line arguments and render the requested text.
-    pass
+    figlet = Figlet()
+    fonts = figlet.getFonts()
+
+    if len(sys.argv) == 1:
+        font = random.choice(fonts)
+    elif len(sys.argv) == 3 and sys.argv[1] in ("-f", "--font") and sys.argv[2] in fonts:
+        font = sys.argv[2]
+    else:
+        sys.exit("Invalid usage")
+
+    figlet.setFont(font=font)
+    print(figlet.renderText(input("Input: ")))
+
 
 if __name__ == "__main__":
     main()

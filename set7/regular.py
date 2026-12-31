@@ -1,5 +1,10 @@
-# Regular, um, Expressions — CS50 Python Problem Set 7
-# TODO: Count occurrences of 'um' as a standalone word, case-insensitively.
+import re
+
+
 def main():
-    pass
-if __name__ == "__main__": main()
+    text = input("Text: ")
+    print(len(re.findall(r"\bum\b", text, flags=re.IGNORECASE)))
+
+
+if __name__ == "__main__":
+    main()

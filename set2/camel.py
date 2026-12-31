@@ -1,9 +1,14 @@
-# Camel Case — CS50 Python Problem Set 2
-# TODO: Read a variable name in camel case and print its snake_case equivalent.
-
 def main():
-    # Read input, convert uppercase letters, and print the result.
-    pass
+    name = input("camelCase: ")
+    result = []
+    for char in name:
+        if char.isupper():
+            result.append("_")
+            result.append(char.lower())
+        else:
+            result.append(char)
+    print("".join(result))
+
 
 if __name__ == "__main__":
     main()

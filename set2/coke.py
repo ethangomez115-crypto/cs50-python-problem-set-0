@@ -1,9 +1,12 @@
-# Coke Machine — CS50 Python Problem Set 2
-# TODO: Simulate accepting the specified coin denominations until the price is paid.
-
 def main():
-    # Track the amount due and display the amount still owed or change.
-    pass
+    amount_due = 50
+    while amount_due > 0:
+        print(f"Amount Due: {amount_due}")
+        coin = int(input("Insert Coin: "))
+        if coin in (25, 10, 5):
+            amount_due -= coin
+    print(f"Change Owed: {abs(min(amount_due, 0))}")
+
 
 if __name__ == "__main__":
     main()

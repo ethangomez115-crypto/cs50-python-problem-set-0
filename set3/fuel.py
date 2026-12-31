@@ -1,17 +1,33 @@
-# Fuel Gauge — CS50 Python Problem Set 3
-# TODO: Implement convert and gauge, including invalid fractions and E/F thresholds.
-
 def main():
-    # Prompt until a valid fraction is entered, then print the gauge result.
-    pass
+    while True:
+        try:
+            percentage = convert(input("Fraction: "))
+            print(gauge(percentage))
+            break
+        except (ValueError, ZeroDivisionError):
+            continue
+
 
 def convert(fraction):
-    # Convert a fraction such as 3/4 to an integer percentage.
-    pass
+    try:
+        numerator, denominator = fraction.split("/")
+        numerator = int(numerator)
+        denominator = int(denominator)
+    except (ValueError, AttributeError):
+        raise ValueError
+
+    if denominator == 0 or numerator > denominator or numerator < 0:
+        raise ValueError
+    return round(numerator / denominator * 100)
+
 
 def gauge(percentage):
-    # Return the required E, F, or percentage string.
-    pass
+    if percentage <= 1:
+        return "E"
+    if percentage >= 99:
+        return "F"
+    return f"{percentage}%"
+
 
 if __name__ == "__main__":
     main()

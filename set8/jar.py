@@ -1,17 +1,27 @@
-# Cookie Jar — CS50 Python Problem Set 8
-# TODO: Implement Jar capacity, size, deposit, withdraw, and string behavior.
 class Jar:
     def __init__(self, capacity=12):
-        pass
+        if not isinstance(capacity, int) or capacity < 0:
+            raise ValueError
+        self._capacity = capacity
+        self._size = 0
+
     def __str__(self):
-        pass
+        return "🍪" * self._size
+
     def deposit(self, n):
-        pass
+        if not isinstance(n, int) or n < 0 or self._size + n > self._capacity:
+            raise ValueError
+        self._size += n
+
     def withdraw(self, n):
-        pass
+        if not isinstance(n, int) or n < 0 or n > self._size:
+            raise ValueError
+        self._size -= n
+
     @property
     def capacity(self):
-        pass
+        return self._capacity
+
     @property
     def size(self):
-        pass
+        return self._size

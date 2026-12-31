@@ -1,8 +1,23 @@
-# NUMB3RS — CS50 Python Problem Set 7
-# TODO: Implement validate for IPv4 addresses using the assignment's rules.
+import re
+
+
 def main():
-    pass
+    ip = input("IPv4 Address: ")
+    print(validate(ip))
+
+
 def validate(ip):
-    # Return True for a valid IPv4 address and False otherwise.
-    pass
-if __name__ == "__main__": main()
+    match = re.fullmatch(r"(\d{1,3})\.(\d{1,3})\.(\d{1,3})\.(\d{1,3})", ip)
+    if not match:
+        return False
+    parts = match.groups()
+    for part in parts:
+        if len(part) > 1 and part.startswith("0"):
+            return False
+        if not 0 <= int(part) <= 255:
+            return False
+    return True
+
+
+if __name__ == "__main__":
+    main()

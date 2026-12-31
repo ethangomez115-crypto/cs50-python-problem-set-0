@@ -1,9 +1,10 @@
-# Emojize — CS50 Python Problem Set 4
-# TODO: Convert supported emoji aliases using the emoji library.
+import emoji
+
 
 def main():
-    # Read text, emojize it, and print the result.
-    pass
+    text = input("Input: ")
+    print("Output:", emoji.emojize(text, language="alias"))
+
 
 if __name__ == "__main__":
     main()
